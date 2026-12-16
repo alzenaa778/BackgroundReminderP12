@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Background Reminder P12</string>
+    <string name="channel_name">Sinkronisasi Daftar Buku</string>
+    <string name="channel_description">Pemberitahuan saat sinkronisasi daftar buku selesai</string>
+    <string name="notif_title">Daftar buku diperbarui</string>
+    <string name="notif_body">Sinkronisasi selesai. Total %1$d buku tersimpan. Ketuk untuk membuka aplikasi.</string>
+</resources>
