@@ -1,7 +1,7 @@
 # Background Reminder P12 — Sinkronisasi Daftar Buku
 
 Tugas Pertemuan 12, Pemrograman Bergerak (3 SKS).
-Nama: Aliza Alfaleri · NIM: 0101525003 · Variasi digit akhir 2–3: **Sinkronisasi daftar buku**
+Nama: Alzena Azalia · NIM: 0102523012 · Variasi digit akhir 2–3: **Sinkronisasi daftar buku**
 
 Fitur "Background Reminder" untuk project Kotlin + Jetpack Compose (kelanjutan P11).
 Pengguna menekan **Jadwalkan**, WorkManager menjalankan pekerjaan tertunda (simulasi sinkronisasi
@@ -58,7 +58,7 @@ Tabel hasil lengkap ada di laporan PDF.
 
 ## Deklarasi penggunaan AI
 - Tool: Claude (Anthropic).
-- Bagian yang dibantu: kerangka source Kotlin, README, draf laporan.
-- Diverifikasi dan diubah sendiri: **[ISI sendiri setelah menjalankan dan memahami kode, mis. menjalankan semua skenario uji, mengubah teks notifikasi, dsb.]**
+- Bagian yang dibantu: kerangka source Kotlin,dan  README.
+- Diverifikasi dan di ubah sendiri.
 
-Repository: **[ISI URL repo]** · Video: **[ISI URL video]**
+Repository: **[github.com/alzenaa778/BackgroundReminderP12]** · Video: **[[ISI URL video](https://drive.google.com/file/d/1TKW_5ZZyudOYD0-d6lzupurfp0iSJPlz/view?usp=drive_link)]**
